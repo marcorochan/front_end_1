@@ -1,24 +1,11 @@
-body{
-    background-color:rgb(240, 140, 157);
-}
-
-div {
-    border: 4px solid rgb(49, 167, 49);
-    width: 1280px;
-}
-
 header{
     background-color:rgb(117, 102, 234);
     color: brown;
     height: 120px;
-}
-h2 {
-    color: rgb(61, 24, 10);
-    font-size: 20px;
-}
-
-.verdinho {
-    color: greenyellow;
+    display: flex; /*o pai recebe pra alinhar e posicionar os filhos*/
+    flex-direction: column; /*define o eixo principal do alinhamento*/
+    justify-content: flex-start;
+    align-items: center;
 }
 
 nav {
@@ -27,23 +14,62 @@ nav {
     height: 40px;
 }
 
-#diferente {
-    color: black;
-}
-
 main {
     background-color: yellowgreen;
     display: flex;
+    flex-direction: row;
+
     /* height: 510px; */
      /*comentario se coloca com barra asterisco e
      fecha com asterisco e barra e o comentario fica entre os asteriscos*/
 }
 
+body{
+    background-color:rgb(240, 140, 157);
+
+}
+
+div {
+    border: 4px solid rgb(49, 167, 49);
+    width: 1280px;
+}
+
+h2 {
+    color: rgb(122, 110, 110);
+    font-size: 20px;
+}
+
+#imagem-aside {
+    width: 350px;
+    align-self: center;
+
+}
+.verdinho {
+    color: greenyellow;
+    align-self: flex-start;
+}
+
+
+#diferente {
+    color: black;
+}
+
+
 section {
     background-color:aquamarine; /*background-color é a cor de fundo 
     e color é a cor do texto*/
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
     width: 900px;
     height: 500px;
+}
+
+.titulo-start {
+    color: rgb(122, 110, 110);
+    font-size: 18px;
+    align-self: flex-start;
 }
 
 article {
@@ -59,6 +85,8 @@ color:black;
 aside {
     background-color:crimson;
     position: relative;
+    display: flex;
+    flex-direction: column;
     width: 380px;
     height: 500px;
 }
